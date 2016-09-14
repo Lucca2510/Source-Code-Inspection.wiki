@@ -4,28 +4,28 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 <h2>1.1	Catálogo dos Atores</h2>
 <table>
-<th>
+<tr>
 <td>
 Ator
 </td>
 <td>
 Descrição
 </td>
-</th>
+</tr>
 <tr>
 
 <td>Cliente</td><td>Usuário da máquina de vender bilhetes.</td>
 </tr>
 </table>
 
-1.2	Diagrama dos Casos de Uso
+<h2>1.2	Diagrama dos Casos de Uso</h2>
 
  
 
 
-1.3	Especificação dos Casos de Uso
+<h2>1.3	Especificação dos Casos de Uso</h2>
 
-1.3.1	CSU01 – Inserir dinheiro
+<h3>1.3.1	CSU01 – Inserir dinheiro</h3>
 
 Identificador	CSU01
 Nome	Inserir dinheiro
