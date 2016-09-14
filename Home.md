@@ -56,17 +56,17 @@ Descrição
 
 </table>
 <h3>1.3.2	CSU02 – Solicitar bilhete</h3>
-
-Identificador	CSU02
-Nome	Solicitar bilhete
-Atores	Cliente
-Sumário	Um único bilhete de transporte é impresso.
-Complexidade	Fácil
-Regras de Negócio	N/D
-Pré-condições	N/D
-Pós-condição	Um bilhete é impresso e seu valor é debitado do saldo disponível.
-Pontos de Inclusão	N/D
-Pontos de Extensão	N/D
+<table>
+<tr><td>Identificador</td>	<td>CSU02</td></tr>
+<tr><td>Nome</td>	<td>Solicitar bilhete</td></tr>
+<tr><td>Atores</td>	<td>Cliente</td></tr>
+<tr><td>Sumário</td>	<td>Um único bilhete de transporte é impresso.<td></tr>
+<tr><td>Complexidade</td>	<td>Fácil</td></tr>
+<tr><td>Regras de Negócio</td>	<td>N/D</td></tr>
+<tr><td>Pré-condições</td>	<td>N/D</td></tr>
+<tr><td>Pós-condição</td>	<td>Um bilhete é impresso e seu valor é debitado do saldo disponível.</td></tr>
+<tr><td>Pontos de Inclusão</td>	<td>N/D</td></tr>
+<tr><td>Pontos de Extensão</td>	<td>N/D</td></tr>
 
 Fluxo Principal
 Ações do Ator	Ações do Sistema
@@ -79,6 +79,7 @@ Ações do Ator	Ações do Sistema
 	1. O Sistema informa que o saldo é insuficiente.
 	2. Volta ao passo 3 do Fluxo Principal.
 
+</table>
 
 <h3>1.3.2	CSU03 – Solicitar troco</h3>
 
