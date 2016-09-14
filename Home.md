@@ -38,7 +38,7 @@ Descrição
 <tr><td>Pontos de Inclusão</td>	<td>N/D</td></tr>
 <tr><td>Pontos de Extensão</td>	<td>N/D</td></tr>
 
-<tr><th>Fluxo Principal</th></tr>
+<tr><th colspan="2">Fluxo Principal</th></tr>
 <tr><td>Ações do Ator</td>	<td>Ações do Sistema</td></tr>
 1. O Cliente insere uma nota de papel-moeda.	
 	2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes.
