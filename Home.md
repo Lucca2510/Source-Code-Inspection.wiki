@@ -20,7 +20,7 @@ Descrição
 
 <h2>1.2	Diagrama dos Casos de Uso</h2>
 
- 
+ ![](https://github.com/lufe123/Source-Code-Inspection/blob/master/ImagesWiki/casodeuso.png)
 
 
 <h2>1.3	Especificação dos Casos de Uso</h2>
@@ -116,7 +116,7 @@ Ações do Ator	Ações do Sistema
 
 2.2	Diagrama de Classes de interação
 
- ![](https://github.com/lufe123/Source-Code-Inspection/blob/master/ImagesWiki/casodeuso.png)
+ 
 2.3	Diagrama de Seqüência – Inserir dinheiro
 
  
