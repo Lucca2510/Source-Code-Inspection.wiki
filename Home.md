@@ -106,31 +106,34 @@ Descrição
 <h2>1.4	Protótipos</h2>
 
 <h3>1.4.1	Tela principal</h2>
-
+![](https://github.com/lufe123/Source-Code-Inspection/blob/master/ImagesWiki/telaPrinc.png)
  
 
 
 <h1>2	Projeto Orientado a Objetos</h1>
 
 <h2>2.1	Diagrama de Classes Principal</h2>
-
+![](https://github.com/lufe123/Source-Code-Inspection/blob/master/ImagesWiki/diagramaClasses.png)
  
 
 
 <h2>2.2	Diagrama de Classes de interação</h2>
-
+![](https://github.com/lufe123/Source-Code-Inspection/blob/master/ImagesWiki/classesIteracao.png)
  
 <h2>2.3	Diagrama de Seqüência – Inserir dinheiro</h2>
 
- 
+ ![](https://github.com/lufe123/Source-Code-Inspection/blob/master/ImagesWiki/seqDinheiro.png)
 
 <h2>2.4	Diagrama de Seqüência – Solicitar bilhete</h2>
 
+ ![](https://github.com/lufe123/Source-Code-Inspection/blob/master/ImagesWiki/seqBilhete.png)
  
 
 <h2>2.5	Diagrama de Seqüência – Solicitar troco</h2>
 
  
+
+ ![](https://github.com/lufe123/Source-Code-Inspection/blob/master/ImagesWiki/seqTroco.png)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
