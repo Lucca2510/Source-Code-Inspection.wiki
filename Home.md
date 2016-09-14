@@ -55,7 +55,7 @@ Descrição
 <tr> <td></td>   <td>4. Volta ao passo 6 do Fluxo Principal.</td></tr>
 
 </table>
-<h2>1.3.2	CSU02 – Solicitar bilhete</h2>
+<h3>1.3.2	CSU02 – Solicitar bilhete</h3>
 
 Identificador	CSU02
 Nome	Solicitar bilhete
@@ -80,7 +80,7 @@ Ações do Ator	Ações do Sistema
 	2. Volta ao passo 3 do Fluxo Principal.
 
 
-<h2>1.3.2	CSU03 – Solicitar troco</h2>
+<h3>1.3.2	CSU03 – Solicitar troco</h3>
 
 Identificador	CSU03
 Nome	Solicitar troco
@@ -100,32 +100,32 @@ Ações do Ator	Ações do Sistema
 	3. O Sistema zera o valor do saldo.
 	3. O sistema informa o saldo atual. Caso de Uso é encerrado.
 
-1.4	Protótipos
+<h2>1.4	Protótipos</h2>
 
-1.4.1	Tela principal
-
- 
-
-
-2	Projeto Orientado a Objetos
-
-2.1	Diagrama de Classes Principal
+<h3>1.4.1	Tela principal</h2>
 
  
 
 
-2.2	Diagrama de Classes de interação
+<h1>2	Projeto Orientado a Objetos</h1>
 
- 
-2.3	Diagrama de Seqüência – Inserir dinheiro
-
- 
-
-2.4	Diagrama de Seqüência – Solicitar bilhete
+<h2>2.1	Diagrama de Classes Principal</h2>
 
  
 
-2.5	Diagrama de Seqüência – Solicitar troco
+
+<h2>2.2	Diagrama de Classes de interação</h2>
+
+ 
+<h2>2.3	Diagrama de Seqüência – Inserir dinheiro</h2>
+
+ 
+
+<h2>2.4	Diagrama de Seqüência – Solicitar bilhete</h2>
+
+ 
+
+<h2>2.5	Diagrama de Seqüência – Solicitar troco</h2>
 
  
 
