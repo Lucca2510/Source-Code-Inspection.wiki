@@ -106,6 +106,8 @@ Descrição
 <h2>1.4	Protótipos</h2>
 
 <h3>1.4.1	Tela principal</h2>
+
+
 ![](https://github.com/lufe123/Source-Code-Inspection/blob/master/ImagesWiki/telaPrinc1.png)
  
 
