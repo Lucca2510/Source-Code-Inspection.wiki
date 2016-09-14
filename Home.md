@@ -68,13 +68,13 @@ Descrição
 <tr><td>Pontos de Inclusão</td>	<td>N/D</td></tr>
 <tr><td>Pontos de Extensão</td>	<td>N/D</td></tr>
 
-<tr>Fluxo Principal</tr>
+<tr><th colspan="2">Fluxo Principal</th></tr>
 <tr>Ações do Ator	Ações do Sistema</tr>
 <tr><td>1. O Cliente solicita impressão do bilhete de transporte.</td><td></td></tr>	
 <tr>	<td></td><td>2. O Sistema verifica o saldo e emite o bilhete.</td></tr>
 <tr>	<td></td><td>3. O sistema informa o saldo atual. Caso de Uso é encerrado.</td></tr>
 
-<tr><th colspan="2>"Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete.</th></tr>
+<tr><th colspan="2">Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete.</th></tr>
 <tr><td>Ações do Ator</td>	<td>Ações do Sistema</td></tr>
 <tr>    <td></td><td>1. O Sistema informa que o saldo é insuficiente.</td></tr>
 <tr>	<td></td><td>2. Volta ao passo 3 do Fluxo Principal.</td></tr>
@@ -94,7 +94,7 @@ Descrição
 <tr><td>Pontos de Inclusão</td>	<td>N/D</td></tr>
 <tr><td>Pontos de Extensão</td>	<td>N/D</td></tr>
 
-<tr><td colspan="2">Fluxo Principal</td></tr>
+<tr><th colspan="2">Fluxo Principal</th></tr>
 <tr><td>Ações do Ator</td>	<td>Ações do Sistema</td></tr>
 <tr><td>1. O Cliente solicita devolução do saldo restante como troco.</td><td></td></tr>	
 <tr><td></td><td>	2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda.</td></tr>
