@@ -26,20 +26,20 @@ Descrição
 <h2>1.3	Especificação dos Casos de Uso</h2>
 
 <h3>1.3.1	CSU01 – Inserir dinheiro</h3>
+<table>
+<tr><td>Identificador</td>	<td>CSU01</td></tr>
+<tr><td>Nome</td>	<td>Inserir dinheiro</td></tr>
+<tr><td>Atores</td>	<td>Cliente</td></tr>
+<tr><td>Sumário</td>	<td>Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.</td></tr>
+<tr><td>Complexidade</td>	<td>Médio</td></tr>
+<tr><td>Regras de Negócio</td>	<td>N/D</td></tr>
+<tr><td>Pré-condições	N/D</td></tr>
+<tr><td>Pós-condição</td>	<td>O valor inserido é adicionado ao saldo total disponível.</td></tr>
+<tr><td>Pontos de Inclusão</td>	<td>N/D</td></tr>
+<tr><td>Pontos de Extensão</td>	<td>N/D</td></tr>
 
-Identificador	CSU01
-Nome	Inserir dinheiro
-Atores	Cliente
-Sumário	Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.
-Complexidade	Médio
-Regras de Negócio	N/D
-Pré-condições	N/D
-Pós-condição	O valor inserido é adicionado ao saldo total disponível.
-Pontos de Inclusão	N/D
-Pontos de Extensão	N/D
-
-Fluxo Principal
-Ações do Ator	Ações do Sistema
+<tr><td>Fluxo Principal</td></tr>
+<tr><td>Ações do Ator</td>	<td>Ações do Sistema</td></tr>
 1. O Cliente insere uma nota de papel-moeda.	
 	2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes.
 	3. O Sistema valida a nota de papel-moeda inserida.
@@ -54,7 +54,7 @@ Ações do Ator	Ações do Sistema
 3. O Cliente retira a nota de papel-moeda.	
 	4. Volta ao passo 6 do Fluxo Principal.
 
-
+</table>
 1.3.2	CSU02 – Solicitar bilhete
 
 Identificador	CSU02
