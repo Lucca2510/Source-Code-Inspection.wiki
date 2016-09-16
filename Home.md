@@ -30,7 +30,7 @@ Descrição
 <tr><td>Identificador</td>	<td>CSU01</td></tr>
 <tr><td>Nome</td>	<td>Inserir dinheiro</td></tr>
 <tr><td>Atores</td>	<td>Cliente</td></tr>
-<tr><td>Sumário</td>	<td>Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.</td></tr>
+<tr><td>Sumário</td>	<td>Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por notas papel-moeda.</td></tr>
 <tr><td>Complexidade</td>	<td>Médio</td></tr>
 <tr><td>Regras de Negócio</td>	<td>N/D</td></tr>
 <tr><td>Pré-condições	N/D</td></tr>
